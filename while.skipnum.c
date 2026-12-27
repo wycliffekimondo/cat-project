@@ -1,14 +1,18 @@
-#include<stdio.h>
-int main()
+#include <stdio.h>
+
+int main(void)
 {
-    int num;
-    while (num<10,num++)
+    int num = 0;
+
+    while (num < 10)
     {
-        /* code */
-        if(num%3==0){
-            num++;
+        num++;
+        if (num % 3 == 0)
+        {
+            continue;
         }
-    continue;    
+        printf("%d\n", num);
     }
+
     return 0;
 }

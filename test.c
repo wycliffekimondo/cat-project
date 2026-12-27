@@ -65,11 +65,13 @@
 // }
 
 #include <stdio.h>
-int main()
+
+int main(void)
 {
     int c;
-    for (c = 1;c<=5;++c){
-        printf("%d*%d=%d\n",c,c*3);
+    for (c = 1; c <= 5; ++c)
+    {
+        printf("%d*%d=%d\n", c, 3, c * 3);
     }
     return 0;
 }

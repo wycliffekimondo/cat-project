@@ -1,0 +1,6 @@
+# Compiled binaries and build artifacts
+*.out
+*.exe
+*.o
+a.out
+grep
